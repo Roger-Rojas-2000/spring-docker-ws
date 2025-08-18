@@ -22,7 +22,7 @@ pipeline {
             steps {
                 script {
                     // Usa la llave SSH registrada en Jenkins (ID: vm-ssh-key)
-                    sshagent (credentials: ['vm-ssh-key']) {
+                    sshagent (credentials: ['aws_agente']) {
                         // Limpiar carpeta en la VM
                         sh """
                             ssh -o StrictHostKeyChecking=no $VM_USER@$VM_HOST 'rm -rf /tmp/app'
