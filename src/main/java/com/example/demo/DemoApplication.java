@@ -16,6 +16,6 @@ public class DemoApplication {
 class HelloController {
     @GetMapping("/")
     public String hello() {
-        return "Hello CI/CD World!";
+        return "Hola Roger Rojas - CI/CD con Jenkins y ubuntu como agente!";
     }
 }
